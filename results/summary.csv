@@ -1,0 +1,6 @@
+,f1_all_pixels,f1_all_pixels,f1_per_photo,f1_per_photo,crack_share,crack_share
+,mean,std,mean,std,mean,std
+way,,,,,,
+random,0.698,0.075,0.715,0.052,0.029,0.005
+least sure,0.758,0.021,0.747,0.009,0.033,0.003
+different,0.77,0.01,0.753,0.009,0.034,0.003

@@ -1,0 +1,7 @@
+DeepCrack, 300 training and 237 test photos with marked cracks
+Liu Y., Yao J., Lu X., Xie R., Li L. (2019). DeepCrack: A deep hierarchical feature learning
+architecture for crack segmentation. Neurocomputing 338, 139-153.
+https://github.com/yhlleo/DeepCrack
+For non-commercial research only. The photos are not copied here.
+
+Already downloaded for my crack width project (03). Expected in ../03-crack-width/data/deepcrack
